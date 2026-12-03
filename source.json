@@ -1,0 +1,10 @@
+{
+  "name": "Sokouu IPA 源",
+  "identifier": "com.github.sokouu87.ipa-releases",
+  "sourceURL": "https://raw.githubusercontent.com/sokouu87/ipa-releases/main/source.json",
+  "sourceicon": "",
+  "message": "IPA 安装包归档。新版本发布后，会出现在此软件源中。",
+  "payURL": "",
+  "unlockURL": "",
+  "apps": []
+}
