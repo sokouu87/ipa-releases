@@ -21,13 +21,13 @@
     {
       "name": "聚合热榜",
       "bundleIdentifier": "com.sokouu.juhenews",
-      "version": "1.2.80",
-      "buildVersion": "84",
-      "versionDate": "2026-12-04T08:21:30Z",
-      "size": 16382542,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.80-84/JuheNews-1.2.80-build84.ipa",
+      "version": "1.2.81",
+      "buildVersion": "85",
+      "versionDate": "2026-12-04T08:49:10Z",
+      "size": 16382234,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.81-85/JuheNews-1.2.81-build85.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.77-81/JuheNews.png",
-      "localizedDescription": "平板浏览页恢复 128px 固定侧栏，每行一个站点。点站点或分组后侧栏保持展开，向左滑动侧栏即可收起。手机继续使用原有的选站视图。"
+      "localizedDescription": "平板浏览页的站点栏默认展开，点左上角图标即可收起或展开。修复列表顶部重复预留的状态栏间距。手机仍可右滑选站。"
     }
   ]
 }
