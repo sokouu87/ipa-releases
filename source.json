@@ -23,11 +23,11 @@
       "bundleIdentifier": "com.sokouu.juhenews",
       "version": "1.2.83",
       "buildVersion": "87",
-      "versionDate": "2026-12-04T14:13:36Z",
-      "size": 16387232,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.83-87/JuheNews-1.2.83-build87.ipa",
+      "versionDate": "2026-12-04T18:07:22Z",
+      "size": 16671340,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.83-87-native/JuheNews-dev.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.77-81/JuheNews.png",
-      "localizedDescription": "浏览页右滑拉出选站深度消除掉帧：拖拽期隐藏不可见原生下拉控件使拖拽布局归零（18次→0次）、像素对齐位移、图标空闲预解码、暂停顶栏毛玻璃与 iOS 26 原生液态玻璃实时重模糊，并将松手无障碍/显隐切换延后至落位完成。浏览页卡片左滑深度优化：绕过 WebKit 60Hz rAF 节流改为即时跟手绘制，隔离卡片与正文布局边界，为圆角裁切启用硬件 CALayer 合成，短滑/长滑切档改纯 GPU 透明度切换（零布局零背景重绘）。消除浏览页起手强排与 iOS 桥全子树 MutationObserver 监听风暴，并开启 WKWebView 不透明合成（web.isOpaque = true），整体提升 iPhone ProMotion 跟手顺滑度。"
+      "localizedDescription": "原生列表壳的真机调试包。简报、设置和同步打开原版页面。版本号仍是 1.2.83（87）。个人开发签名到 2026-12-11，全能签可沿用原身份重新签名后安装。"
     }
   ]
 }
