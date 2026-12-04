@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "77",
-      "versionDate": "2026-12-03T21:11:42Z",
-      "size": 37975366,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-77/MPLite-Hyrule-1.3.3-77.ipa",
-      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-77/MoviePilot.png",
-      "localizedDescription": "推荐和探索各分页独立保存筛选。期待榜移除最低评分，其他分页保留各自的评分门槛。"
+      "buildVersion": "78",
+      "versionDate": "2026-12-04T04:46:28Z",
+      "size": 37991697,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-78/MPLite-Hyrule-1.3.3-78.ipa",
+      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-78/MoviePilot.png",
+      "localizedDescription": "订阅和下载可在提交后立即返回，结果由现有通知提示。剧集总铃铛订阅全部普通季，季度卡片支持按季搜索与订阅。"
     },
     {
       "name": "聚合热榜",
