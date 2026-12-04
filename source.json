@@ -21,13 +21,13 @@
     {
       "name": "聚合热榜",
       "bundleIdentifier": "com.sokouu.juhenews",
-      "version": "1.2.78",
-      "buildVersion": "82",
-      "versionDate": "2026-12-04T05:01:25Z",
-      "size": 16382742,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.78-82/JuheNews-1.2.78-build82.ipa",
+      "version": "1.2.79",
+      "buildVersion": "83",
+      "versionDate": "2026-12-04T07:37:26Z",
+      "size": 16381738,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.79-83/JuheNews-1.2.79-build83.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.77-81/JuheNews.png",
-      "localizedDescription": "右划打开选站，左划返回文章列表。选站页显示分组横条，下方排列四列站标。移除选站页底部横幅，淡化文章左滑操作的配色。"
+      "localizedDescription": "聚合热榜 1.2.79（build 83）。平板右滑打开侧栏，在侧栏向左滑收起。分组与站标全部展开。文章列表以骨架占位加载。分组文章以站标开头，左长滑打开 AI 摘要。"
     }
   ]
 }
