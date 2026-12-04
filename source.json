@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "79",
-      "versionDate": "2026-12-04T06:03:57Z",
-      "size": 37989744,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-79/MPLite-Hyrule-1.3.3-79.ipa",
-      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-79/MoviePilot.png",
-      "localizedDescription": "季度卡片移除订阅和缺失文字标签。搜索和铃铛沿用详情页圆形底色，白色空心铃铛可订阅，黄色实心铃铛表示已订阅。"
+      "buildVersion": "80",
+      "versionDate": "2026-12-04T06:57:15Z",
+      "size": 37990809,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-80/MPLite-Hyrule-1.3.3-80.ipa",
+      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-80/MoviePilot.png",
+      "localizedDescription": "季度海报铺满卡片左侧。搜索和订阅按钮缩小，紧跟右侧季名、日期和集数。"
     },
     {
       "name": "聚合热榜",
