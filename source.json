@@ -17,6 +17,17 @@
       "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-77/MPLite-Hyrule-1.3.3-77.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-77/MoviePilot.png",
       "localizedDescription": "推荐和探索各分页独立保存筛选。期待榜移除最低评分，其他分页保留各自的评分门槛。"
+    },
+    {
+      "name": "聚合热榜",
+      "bundleIdentifier": "com.sokouu.juhenews",
+      "version": "1.2.77",
+      "buildVersion": "81",
+      "versionDate": "2026-12-04T04:25:35Z",
+      "size": 16383872,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.77-81/JuheNews-1.2.77-build81.ipa",
+      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.77-81/JuheNews.png",
+      "localizedDescription": "手机右划打开四列站标。自定义分组可合并查看多个站点的文章，平板右划可切换站点栏。文章短滑和长滑动作可在设置中更改。"
     }
   ]
 }
