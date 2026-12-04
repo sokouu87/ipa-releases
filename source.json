@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "83",
-      "versionDate": "2026-12-04T15:18:42Z",
-      "size": 38012615,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-83/MPLite-Hyrule-1.3.3-83.ipa",
-      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-83/MoviePilot.png",
-      "localizedDescription": "## 1.3.3 (83)\n\n- 调整电视剧详情页季卡三行文字布局：\n  - 第一行：第 x 季 + 播出日期\n  - 第二行：评分 + 周几播出\n  - 第三行：已播/总集数进度与搜索/订阅按钮维持不变"
+      "buildVersion": "84",
+      "versionDate": "2026-12-04T16:05:27Z",
+      "size": 38016958,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-84/MPLite-Hyrule-1.3.3-84.ipa",
+      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-84/MoviePilot.png",
+      "localizedDescription": "## 1.3.3 (84)\n\n- 豆瓣单季条目季卡优先采用豆瓣分（`豆 X.X` 绿色标识），其余季与无豆瓣分时回查补齐 TMDB 单季分（`TMDB X.X` 青蓝标识）"
     },
     {
       "name": "聚合热榜",
