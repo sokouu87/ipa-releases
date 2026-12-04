@@ -21,13 +21,13 @@
     {
       "name": "聚合热榜",
       "bundleIdentifier": "com.sokouu.juhenews",
-      "version": "1.2.82",
-      "buildVersion": "86",
-      "versionDate": "2026-12-04T13:27:09Z",
-      "size": 16386275,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.82-86/JuheNews-1.2.82-build86.ipa",
+      "version": "1.2.83",
+      "buildVersion": "87",
+      "versionDate": "2026-12-04T14:13:36Z",
+      "size": 16387232,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.83-87/JuheNews-1.2.83-build87.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.77-81/JuheNews.png",
-      "localizedDescription": "正文右滑返回改为原地直推（零 DOM 重挂与零全子树滚动扫描），消除拖拽首帧与逐帧布局抖动，新增末段加速轻甩惯性滑出与入场动效。浏览页右划拉出选站与选站内左划关闭改为即时跟手绘制，消除首帧样式级联与松手重排卡顿，支持短距轻甩惯性开关与按钮滑入/滑出过渡。统一双端切页、摘要浮层、沉浸顶栏/底栏与行左滑复位曲线为弹性减速，并缓存切页返回快照样式表，全面提升手势与转场流畅度。"
+      "localizedDescription": "浏览页右滑拉出选站深度消除掉帧：拖拽期隐藏不可见原生下拉控件使拖拽布局归零（18次→0次）、像素对齐位移、图标空闲预解码、暂停顶栏毛玻璃与 iOS 26 原生液态玻璃实时重模糊，并将松手无障碍/显隐切换延后至落位完成。浏览页卡片左滑深度优化：绕过 WebKit 60Hz rAF 节流改为即时跟手绘制，隔离卡片与正文布局边界，为圆角裁切启用硬件 CALayer 合成，短滑/长滑切档改纯 GPU 透明度切换（零布局零背景重绘）。消除浏览页起手强排与 iOS 桥全子树 MutationObserver 监听风暴，并开启 WKWebView 不透明合成（web.isOpaque = true），整体提升 iPhone ProMotion 跟手顺滑度。"
     }
   ]
 }
