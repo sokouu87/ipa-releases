@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "82",
-      "versionDate": "2026-12-04T10:44:50Z",
-      "size": 38008828,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-82/MPLite-Hyrule-1.3.3-82.ipa",
-      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-82/MoviePilot.png",
-      "localizedDescription": "- 修复季度卡片播出星期探测：支持无时区 TMDB 分集与流媒体剧集按北京时间换算，豆瓣入口自动回查 TMDB 详情补齐外部 ID、制片国家与平台信息，不再频繁退化为「排期待定」。\n- 修复已播/总集数（x/x）统计：在播剧存在未定档集数或当天播出边界时正常计数；季卡总集数缺失或为 0 时自动从已拉取分集与 TMDB 季信息回填，避免出现「—/—」。"
+      "buildVersion": "83",
+      "versionDate": "2026-12-04T15:18:42Z",
+      "size": 38012615,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-83/MPLite-Hyrule-1.3.3-83.ipa",
+      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-83/MoviePilot.png",
+      "localizedDescription": "## 1.3.3 (83)\n\n- 调整电视剧详情页季卡三行文字布局：\n  - 第一行：第 x 季 + 播出日期\n  - 第二行：评分 + 周几播出\n  - 第三行：已播/总集数进度与搜索/订阅按钮维持不变"
     },
     {
       "name": "聚合热榜",
