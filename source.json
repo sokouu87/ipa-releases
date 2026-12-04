@@ -21,13 +21,13 @@
     {
       "name": "聚合热榜",
       "bundleIdentifier": "com.sokouu.juhenews",
-      "version": "1.2.81",
-      "buildVersion": "85",
-      "versionDate": "2026-12-04T08:49:10Z",
-      "size": 16382234,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.81-85/JuheNews-1.2.81-build85.ipa",
+      "version": "1.2.82",
+      "buildVersion": "86",
+      "versionDate": "2026-12-04T13:27:09Z",
+      "size": 16386275,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.82-86/JuheNews-1.2.82-build86.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.77-81/JuheNews.png",
-      "localizedDescription": "平板浏览页的站点栏默认展开，点左上角图标即可收起或展开。修复列表顶部重复预留的状态栏间距。手机仍可右滑选站。"
+      "localizedDescription": "正文右滑返回改为原地直推（零 DOM 重挂与零全子树滚动扫描），消除拖拽首帧与逐帧布局抖动，新增末段加速轻甩惯性滑出与入场动效。浏览页右划拉出选站与选站内左划关闭改为即时跟手绘制，消除首帧样式级联与松手重排卡顿，支持短距轻甩惯性开关与按钮滑入/滑出过渡。统一双端切页、摘要浮层、沉浸顶栏/底栏与行左滑复位曲线为弹性减速，并缓存切页返回快照样式表，全面提升手势与转场流畅度。"
     }
   ]
 }
