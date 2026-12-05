@@ -21,13 +21,13 @@
     {
       "name": "聚合热榜",
       "bundleIdentifier": "com.sokouu.juhenews",
-      "version": "1.2.83",
-      "buildVersion": "87",
-      "versionDate": "2026-12-04T18:07:22Z",
-      "size": 16671340,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.83-87-native/JuheNews-dev.ipa",
+      "version": "1.2.84",
+      "buildVersion": "88",
+      "versionDate": "2026-12-05T03:37:36Z",
+      "size": 16388178,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.84-88/JuheNews-1.2.84-build88.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.77-81/JuheNews.png",
-      "localizedDescription": "原生列表壳的真机调试包。简报、设置和同步打开原版页面。版本号仍是 1.2.83（87）。个人开发签名到 2026-12-11，全能签可沿用原身份重新签名后安装。"
+      "localizedDescription": "华尔街日报中文网可在内置浏览器登录后提取可见正文。阅读器会保留文章来源和原始链接。基于正式版界面。"
     }
   ]
 }
