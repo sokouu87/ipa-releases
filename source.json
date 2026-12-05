@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "86",
-      "versionDate": "2026-12-05T03:56:40Z",
-      "size": 37997165,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-86/MPLite-Hyrule-1.3.3-86.ipa",
-      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-86/MoviePilot.png",
-      "localizedDescription": "## 1.3.3 (86)\n\n- 详情页移除「媒体库未收录」播放条并改为在操作栏展示上映日期（仅图标+日期），同步移除简介下方重复上映日期行\n- 详情页四个评分徽章支持点击在去广告内嵌网页查看对应页面（IMDb / 豆瓣 / Letterboxd / Metacritic）\n- 搜索站点同步 MoviePilot IndexerSites 搜索设置（排除网页端未启用搜索的站点）并放大顶部站点图标"
+      "buildVersion": "87",
+      "versionDate": "2026-12-05T06:50:06Z",
+      "size": 37996513,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-87/MPLite-Hyrule-1.3.3-87.ipa",
+      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-87/MoviePilot.png",
+      "localizedDescription": "恢复资源搜索的可选站点，沿用已有勾选，隐藏「朋友」。Letterboxd 的内嵌页保留安全验证，并可直接在系统浏览器中完成。"
     },
     {
       "name": "聚合热榜",
