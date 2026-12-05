@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "87",
-      "versionDate": "2026-12-05T06:50:06Z",
-      "size": 37996513,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-87/MPLite-Hyrule-1.3.3-87.ipa",
-      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-87/MoviePilot.png",
-      "localizedDescription": "恢复资源搜索的可选站点，沿用已有勾选，隐藏「朋友」。Letterboxd 的内嵌页保留安全验证，并可直接在系统浏览器中完成。"
+      "buildVersion": "88",
+      "versionDate": "2026-12-05T08:41:53Z",
+      "size": 38043150,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-88/MPLite-Hyrule-1.3.3-88.ipa",
+      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-88/MoviePilot.png",
+      "localizedDescription": "海拉鲁字幕支持从仪表盘点片名查看当前外挂与处理记录。入库任务显示字幕来源、输出文件、失败原因和已记录的校时结果。"
     },
     {
       "name": "聚合热榜",
