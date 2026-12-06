@@ -28,6 +28,17 @@
       "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.84-88/JuheNews-1.2.84-build88.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.77-81/JuheNews.png",
       "localizedDescription": "华尔街日报中文网可在内置浏览器登录后提取可见正文。阅读器会保留文章来源和原始链接。基于正式版界面。"
+    },
+    {
+      "name": "聚合热榜 M3 内测",
+      "bundleIdentifier": "com.sokouu.juhenews.m3",
+      "version": "1.2.84",
+      "buildVersion": "88",
+      "versionDate": "2026-12-06T14:00:40Z",
+      "size": 16822484,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-m3-qa-v1.2.84-88/JuheNews-M3-qa-1.2.84-88-unsigned.ipa",
+      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.77-81/JuheNews.png",
+      "localizedDescription": "原生列表滑动、AI 摘要和正文笔记的内测包。签名时保留应用标识，可与正式版并存。安装后可在 iPhone 设置中打开原生四标签导航。"
     }
   ]
 }
