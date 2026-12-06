@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "88",
-      "versionDate": "2026-12-05T08:41:53Z",
-      "size": 38043150,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-88/MPLite-Hyrule-1.3.3-88.ipa",
-      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-88/MoviePilot.png",
-      "localizedDescription": "海拉鲁字幕支持从仪表盘点片名查看当前外挂与处理记录。入库任务显示字幕来源、输出文件、失败原因和已记录的校时结果。"
+      "buildVersion": "89",
+      "versionDate": "2026-12-06T17:32:31Z",
+      "size": 38083172,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-89/MPLite-Hyrule-1.3.3-89.ipa",
+      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-89/MoviePilot.png",
+      "localizedDescription": "资源搜索加入中字、官方、国配和完结筛选。排序支持大小、做种数和发布时间，并记住方向。点标题查看完整下载设置，点卡片其他区域直接下载。"
     },
     {
       "name": "聚合热榜",
