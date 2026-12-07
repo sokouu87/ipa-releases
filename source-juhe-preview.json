@@ -1,0 +1,20 @@
+{
+  "name": "聚合热榜 · 独立内测",
+  "identifier": "com.github.sokouu87.juhe-preview",
+  "sourceURL": "https://raw.githubusercontent.com/sokouu87/ipa-releases/main/source-juhe-preview.json",
+  "sourceicon": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.77-81/JuheNews.png",
+  "message": "聚合热榜候选版本",
+  "apps": [
+    {
+      "name": "聚合热榜 · 分享和标注内测",
+      "bundleIdentifier": "com.sokouu.juhenews",
+      "version": "1.2.86",
+      "buildVersion": "90",
+      "versionDate": "2026-12-07T03:48:18.766671Z",
+      "size": 17306208,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-capture-v1.2.86-90/JuheNews-Capture-1.2.86-90-resign.ipa",
+      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.77-81/JuheNews.png",
+      "localizedDescription": "聚合热榜 1.2.86（90）独立内测\n\n从支持 iOS 系统分享的应用保存到稍后读。在浏览和稍后读正文中选文可荧光高亮或写备注，在正文上半部向左滑可打开本文 Markdown 编辑器。选择 Obsidian 笔记目录后可写回文件。\n\n安装需自行重签。主 App 和分享扩展的描述文件都需要授权同一 App Group `group.com.sokouu.juhenews.readlater`。主 Bundle ID 为 `com.sokouu.juhenews`，扩展为 `com.sokouu.juhenews.share`。保留主 Bundle ID 安装可承接既有数据。\n"
+    }
+  ]
+}
