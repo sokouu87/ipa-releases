@@ -1,0 +1,30 @@
+{
+  "name": "聚合 SwiftUI · 全能签内测",
+  "identifier": "com.github.sokouu87.juhe-swiftui-preview",
+  "sourceURL": "https://raw.githubusercontent.com/sokouu87/ipa-releases/main/source-juhe-swiftui.json",
+  "sourceicon": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.77-81/JuheNews.png",
+  "message": "96 并排内测，需用全能签重签。",
+  "apps": [
+    {
+      "name": "聚合热榜 · 96 独立内测",
+      "bundleIdentifier": "com.sokouu.juhenews.m5preview",
+      "version": "1.2.89",
+      "buildVersion": "96",
+      "versionDate": "2026-12-08T06:45:40Z",
+      "size": 17397971,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-swiftui-preview-v1.2.89-96/JuheNews-1.2.89-96-preview-resign.ipa",
+      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.77-81/JuheNews.png",
+      "localizedDescription": "聚合 SwiftUI 1.2.89（96）独立内测，供全能签重签。\n\n- 导入旧备份后，已合并过收藏的账号可再次确认合并新增的公开链接。重复收藏、账号已有备注、已移出条目和私有链接遵循原有规则。\n- 主 App 标识为 `com.sokouu.juhenews.m5preview`，分享扩展标识为 `com.sokouu.juhenews.m5preview.share`。这是与正式 88 并排安装的内测版本。请在全能签关闭「签名后立即安装」，先核对两个标识及签名描述文件。\n- 系统分享扩展通过账号联网保存。若扩展要求重新授权，请用稍后读账号到 [设备授权页](https://jh.sokouu.cc/oauth/setup) 领取设备密钥。\n\n源码提交 `df40cf3a872a923ec83da2971b873536c162966c`。Node 回归 447 项通过，iPhoneOS Release 构建及 IPA 本地校验完成。96 签名后安装及真机回归待验。",
+      "versions": [
+        {
+          "version": "1.2.89",
+          "buildVersion": "96",
+          "date": "2026-12-08T06:45:40Z",
+          "size": 17397971,
+          "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-swiftui-preview-v1.2.89-96/JuheNews-1.2.89-96-preview-resign.ipa",
+          "localizedDescription": "聚合 SwiftUI 1.2.89（96）独立内测，供全能签重签。\n\n- 导入旧备份后，已合并过收藏的账号可再次确认合并新增的公开链接。重复收藏、账号已有备注、已移出条目和私有链接遵循原有规则。\n- 主 App 标识为 `com.sokouu.juhenews.m5preview`，分享扩展标识为 `com.sokouu.juhenews.m5preview.share`。这是与正式 88 并排安装的内测版本。请在全能签关闭「签名后立即安装」，先核对两个标识及签名描述文件。\n- 系统分享扩展通过账号联网保存。若扩展要求重新授权，请用稍后读账号到 [设备授权页](https://jh.sokouu.cc/oauth/setup) 领取设备密钥。\n\n源码提交 `df40cf3a872a923ec83da2971b873536c162966c`。Node 回归 447 项通过，iPhoneOS Release 构建及 IPA 本地校验完成。96 签名后安装及真机回归待验。"
+        }
+      ]
+    }
+  ]
+}
