@@ -21,13 +21,13 @@
     {
       "name": "聚合热榜",
       "bundleIdentifier": "com.sokouu.juhenews",
-      "version": "1.2.84",
-      "buildVersion": "88",
-      "versionDate": "2026-12-05T03:37:36Z",
-      "size": 16388178,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.84-88/JuheNews-1.2.84-build88.ipa",
+      "version": "1.2.85",
+      "buildVersion": "95",
+      "versionDate": "2026-12-10T15:14:41Z",
+      "size": 16412018,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.85-95/JuheNews-1.2.85-build95.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.77-81/JuheNews.png",
-      "localizedDescription": "华尔街日报中文网可在内置浏览器登录后提取可见正文。阅读器会保留文章来源和原始链接。基于正式版界面。"
+      "localizedDescription": "解锁 120Hz 高刷渲染与跟手转场优化：原生底栏改用矩形渐进裁切消除闪现，进出正文与站点保持顶底栏状态；移除阅读页底部翻篇按钮条；全局去除焦点黑框与残留灰底；将「标注」「写笔记」集成到系统选字工具栏第 2、3 位并取消重复底部选字栏。"
     },
     {
       "name": "聚合热榜 M3 内测",
