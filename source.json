@@ -22,12 +22,12 @@
       "name": "聚合热榜",
       "bundleIdentifier": "com.sokouu.juhenews",
       "version": "1.2.85",
-      "buildVersion": "95",
-      "versionDate": "2026-12-10T15:14:41Z",
-      "size": 16412018,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.85-95/JuheNews-1.2.85-build95.ipa",
+      "buildVersion": "98",
+      "versionDate": "2026-12-11T08:30:00Z",
+      "size": 16455320,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.85-98/JuheNews-1.2.85-build98.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.77-81/JuheNews.png",
-      "localizedDescription": "解锁 120Hz 高刷渲染与跟手转场优化：原生底栏改用矩形渐进裁切消除闪现，进出正文与站点保持顶底栏状态；移除阅读页底部翻篇按钮条；全局去除焦点黑框与残留灰底；将「标注」「写笔记」集成到系统选字工具栏第 2、3 位并取消重复底部选字栏。"
+      "localizedDescription": "1. 新增彭博社（Bloomberg）官方 9 频道图文 RSS 合并源，支持隔离静默阅读器、L0 内存缓存与 Wi-Fi 预热（英文可开自动翻译）；\n2. 同步 Android b91 静默去广告规则（JuheBrowserSilentReaderV3）、财新延图、2.0s 订阅水合宽限与在途点击晋升；\n3. 补齐 Stage 0/1 在途配图保护与三端一致同文校验。"
     },
     {
       "name": "聚合热榜 M3 内测",
