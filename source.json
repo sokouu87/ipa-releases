@@ -22,13 +22,21 @@
       "name": "聚合热榜",
       "bundleIdentifier": "com.sokouu.juhenews",
       "version": "1.2.85",
-      "buildVersion": "99",
-      "versionDate": "2026-12-11T18:35:00Z",
-      "size": 16460824,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.85-99/JuheNews-1.2.85-build99.ipa",
+      "buildVersion": "102",
+      "versionDate": "2026-12-12T04:38:00Z",
+      "size": 16464581,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.85-102/JuheNews-1.2.85-build102.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.77-81/JuheNews.png",
-      "localizedDescription": "1. 升级 FT中文网 至 WSJ 同款隔离静默阅读器（支持数字 ID 与新 UUID、保留主图避开作者头像、L0 缓存与 Wi-Fi 预热）；\n2. 新增路透社（Reuters）实时资讯源与隔离阅读器（站点管理→财经金融→＋N 可选开启，支持英文自动翻译、秒识 DataDome 验证）；\n3. 静默去广告规则升至 JuheBrowserSilentReaderV4。",
+      "localizedDescription": "1. 新增金融时报英文网（FT 英文）官方 7 频道 RSS 与隔离阅读器（支持 Cloudflare 中文验证页识别与自动翻译）；\n2. 自定义 OPML 全文 RSS 自带完整正文时默认直接进原生全文阅读页（不再误跳隔离网页），无正文条目自动回退对应外媒隔离阅读器，并放行朗读/连读；\n3. 修复 FT Origami 图片参数被误删导致 400 裂图、WSJ 图片与 OPML 链接 &amp; 实体解码问题。",
       "versions": [
+        {
+          "version": "1.2.85",
+          "buildVersion": "102",
+          "date": "2026-12-12T04:38:00Z",
+          "size": 16464581,
+          "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.85-102/JuheNews-1.2.85-build102.ipa",
+          "localizedDescription": "1. 新增金融时报英文网（FT 英文）官方 7 频道 RSS 与隔离阅读器（支持 Cloudflare 中文验证页识别与自动翻译）；\n2. 自定义 OPML 全文 RSS 自带完整正文时默认直接进原生全文阅读页（不再误跳隔离网页），无正文条目自动回退对应外媒隔离阅读器，并放行朗读/连读；\n3. 修复 FT Origami 图片参数被误删导致 400 裂图、WSJ 图片与 OPML 链接 &amp; 实体解码问题。"
+        },
         {
           "version": "1.2.85",
           "buildVersion": "99",
