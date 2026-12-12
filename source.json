@@ -22,13 +22,21 @@
       "name": "聚合热榜",
       "bundleIdentifier": "com.sokouu.juhenews",
       "version": "1.2.85",
-      "buildVersion": "103",
-      "versionDate": "2026-12-12T04:55:00Z",
-      "size": 16472409,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.85-103/JuheNews-1.2.85-build103.ipa",
+      "buildVersion": "104",
+      "versionDate": "2026-12-12T09:20:00Z",
+      "size": 16475328,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.85-104/JuheNews-1.2.85-build104.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.77-81/JuheNews.png",
-      "localizedDescription": "1. 在财经金融（10）、科技数码（1）、新闻资讯（2）内置 13 个私有全文 RSS 订阅槽位并配齐官方站标（财新数据通/金融我闻/财新周刊、WSJ中英、巴伦周刊、彭博新闻、FT中英、经济学人、The Information、NYT英文、端传媒）；\n2. 新增「我的 / 站点管理 → 私有 RSS 连接」面板：选一次 OPML 文件或粘贴 Token 即自动关注全部 13 源并直读全文（Token 仅存本机，不进安装包/备份且日志脱敏）；\n3. 保留金融时报英文网官方源、FT Origami 400 图片修复与自定义 OPML 全文直读。",
+      "localizedDescription": "1. 修复「华尔街日报·中文」及所有含汉字链接文章正文图片无法显示/存图失败问题：正文图片代理、安全过滤层、原生网络层与媒体播放全面将含中文 Referer 规范化为标准 ASCII 编码；\n2. 优化 WSJ CDN 超大图（width=5000，单张 3–5MB）自动限宽至 width=1600（缩减约 10 倍至 ~200–550KB），列表缩略图与正文图共享缓存、秒开不超时；\n3. 包含 13 个内置私有全文 RSS 槽位与本机 Token 配置面板。",
       "versions": [
+        {
+          "version": "1.2.85",
+          "buildVersion": "104",
+          "date": "2026-12-12T09:20:00Z",
+          "size": 16475328,
+          "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.85-104/JuheNews-1.2.85-build104.ipa",
+          "localizedDescription": "1. 修复「华尔街日报·中文」及所有含汉字链接文章正文图片无法显示/存图失败问题：正文图片代理、安全过滤层、原生网络层与媒体播放全面将含中文 Referer 规范化为标准 ASCII 编码；\n2. 优化 WSJ CDN 超大图（width=5000，单张 3–5MB）自动限宽至 width=1600（缩减约 10 倍至 ~200–550KB），列表缩略图与正文图共享缓存、秒开不超时；\n3. 包含 13 个内置私有全文 RSS 槽位与本机 Token 配置面板。"
+        },
         {
           "version": "1.2.85",
           "buildVersion": "103",
