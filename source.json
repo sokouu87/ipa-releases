@@ -21,14 +21,22 @@
     {
       "name": "聚合热榜",
       "bundleIdentifier": "com.sokouu.juhenews",
-      "version": "1.2.86",
-      "buildVersion": "105",
-      "versionDate": "2026-12-15T14:44:54Z",
-      "size": 16493276,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.86-105/JuheNews-1.2.86-build105.ipa",
+      "version": "1.2.89",
+      "buildVersion": "118",
+      "versionDate": "2026-12-15T15:55:56Z",
+      "size": 16480321,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.89-118/JuheNews-1.2.89-build118.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.77-81/JuheNews.png",
-      "localizedDescription": "1. 从底部「浏览」上滑，经过右侧分组即可预览该组站点。滑到站点松手切换，停在分组松手查看合流，滑回底栏取消。\n2. 分组设置新增 64 个本地 Emoji 图标，支持自定义分组和内置分类。\n3. 各站点可设默认原文、双语或中文。点标题旁的翻译键可切换本篇显示方式。\n4. 简报专题详情默认展示新增信息，收起重复报道，可对照不同说法或切换至全部原文。简报首页和稍后读保持不变。",
+      "localizedDescription": "1. 浏览页左上角显示分组图标和名称，右上角统一管理站点与分组。支持添加 RSS、修改站点设置和选择本地 Emoji。\n2. 去掉「实时热榜」等内置分类，只保留自建分组。未加入分组的站点集中平铺。\n3. 从底部「浏览」上滑，经过右侧分组后滑到站点松手切换。列表右滑打开选站页，左滑操作文章。\n4. 清理旧版横滑切站逻辑，停止提前加载相邻站点，保留当前列表的正文预取。",
       "versions": [
+        {
+          "version": "1.2.89",
+          "buildVersion": "118",
+          "date": "2026-12-15T15:55:56Z",
+          "size": 16480321,
+          "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.89-118/JuheNews-1.2.89-build118.ipa",
+          "localizedDescription": "1. 浏览页左上角显示分组图标和名称，右上角统一管理站点与分组。支持添加 RSS、修改站点设置和选择本地 Emoji。\n2. 去掉「实时热榜」等内置分类，只保留自建分组。未加入分组的站点集中平铺。\n3. 从底部「浏览」上滑，经过右侧分组后滑到站点松手切换。列表右滑打开选站页，左滑操作文章。\n4. 清理旧版横滑切站逻辑，停止提前加载相邻站点，保留当前列表的正文预取。"
+        },
         {
           "version": "1.2.86",
           "buildVersion": "105",
