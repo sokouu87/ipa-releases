@@ -21,14 +21,22 @@
     {
       "name": "聚合热榜",
       "bundleIdentifier": "com.sokouu.juhenews",
-      "version": "1.2.85",
-      "buildVersion": "104",
-      "versionDate": "2026-12-12T09:20:00Z",
-      "size": 16475328,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.85-104/JuheNews-1.2.85-build104.ipa",
+      "version": "1.2.86",
+      "buildVersion": "105",
+      "versionDate": "2026-12-15T14:44:54Z",
+      "size": 16493276,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.86-105/JuheNews-1.2.86-build105.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.77-81/JuheNews.png",
-      "localizedDescription": "1. 修复「华尔街日报·中文」及所有含汉字链接文章正文图片无法显示/存图失败问题：正文图片代理、安全过滤层、原生网络层与媒体播放全面将含中文 Referer 规范化为标准 ASCII 编码；\n2. 优化 WSJ CDN 超大图（width=5000，单张 3–5MB）自动限宽至 width=1600（缩减约 10 倍至 ~200–550KB），列表缩略图与正文图共享缓存、秒开不超时；\n3. 包含 13 个内置私有全文 RSS 槽位与本机 Token 配置面板。",
+      "localizedDescription": "1. 从底部「浏览」上滑，经过右侧分组即可预览该组站点。滑到站点松手切换，停在分组松手查看合流，滑回底栏取消。\n2. 分组设置新增 64 个本地 Emoji 图标，支持自定义分组和内置分类。\n3. 各站点可设默认原文、双语或中文。点标题旁的翻译键可切换本篇显示方式。\n4. 简报专题详情默认展示新增信息，收起重复报道，可对照不同说法或切换至全部原文。简报首页和稍后读保持不变。",
       "versions": [
+        {
+          "version": "1.2.86",
+          "buildVersion": "105",
+          "date": "2026-12-15T14:44:54Z",
+          "size": 16493276,
+          "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/juhe-news-v1.2.86-105/JuheNews-1.2.86-build105.ipa",
+          "localizedDescription": "1. 从底部「浏览」上滑，经过右侧分组即可预览该组站点。滑到站点松手切换，停在分组松手查看合流，滑回底栏取消。\n2. 分组设置新增 64 个本地 Emoji 图标，支持自定义分组和内置分类。\n3. 各站点可设默认原文、双语或中文。点标题旁的翻译键可切换本篇显示方式。\n4. 简报专题详情默认展示新增信息，收起重复报道，可对照不同说法或切换至全部原文。简报首页和稍后读保持不变。"
+        },
         {
           "version": "1.2.85",
           "buildVersion": "104",
