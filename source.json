@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "93",
-      "versionDate": "2026-12-15T07:58:52Z",
-      "size": 36934191,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-93/MPLite-Hyrule-1.3.3-93.ipa",
-      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-93/MoviePilot.png",
-      "localizedDescription": "分类条交互升级（基于第 92 版，配合 NAS MPLiteDiscovery 1.1.1+）：\n- 仿 iOS 系统底栏跟手滑动：按住分类条在「探索｜期待｜电影｜New｜推荐｜剧集｜流媒」之间左右滑动，半透明胶囊实时跟手移动并带跨格触觉反馈，中途不误加载相邻页面，松手即时激活目标栏并平滑归位，取消手势自动回弹。\n- 保留第 92 版全部视觉对齐（与底栏同宽、`New` 蓝色主题色、筛选图标恒定黑色）及第 91 版无限归档、个性化推荐与长按偏好闭环。"
+      "buildVersion": "94",
+      "versionDate": "2026-12-15T09:13:58Z",
+      "size": 36938342,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-94/MPLite-Hyrule-1.3.3-94.ipa",
+      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-94/MoviePilot.png",
+      "localizedDescription": "推荐排序与筛选体验升级（第 94 版，已同步配套 NAS MPLiteDiscovery 1.1.2）：\n- 分类顺序微调：底栏调整为「期待｜电影｜推荐｜New｜剧集｜流媒」，「推荐」与「New」互换位置，「New」保留蓝色主题色。\n- 「推荐」新增最早年份筛选：在推荐筛选抽屉一键选择「不限 / 2024+ / 2022+ / 2020+ / 2015+ / 2010+ / 2000+」，服务端与客户端双重过滤太久远的老片。\n- 服务端近作权重提升（1.1.2）：采用基于作品真实首映年份的双尺度衰减曲线并提高近几年权重，优先浮现近 3–5 年高匹配佳作。"
     },
     {
       "name": "聚合热榜",
