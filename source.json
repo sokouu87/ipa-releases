@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "94",
-      "versionDate": "2026-12-15T09:13:58Z",
-      "size": 36938342,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-94/MPLite-Hyrule-1.3.3-94.ipa",
-      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-94/MoviePilot.png",
-      "localizedDescription": "推荐排序与筛选体验升级（第 94 版，已同步配套 NAS MPLiteDiscovery 1.1.2）：\n- 分类顺序微调：底栏调整为「期待｜电影｜推荐｜New｜剧集｜流媒」，「推荐」与「New」互换位置，「New」保留蓝色主题色。\n- 「推荐」新增最早年份筛选：在推荐筛选抽屉一键选择「不限 / 2024+ / 2022+ / 2020+ / 2015+ / 2010+ / 2000+」，服务端与客户端双重过滤太久远的老片。\n- 服务端近作权重提升（1.1.2）：采用基于作品真实首映年份的双尺度衰减曲线并提高近几年权重，优先浮现近 3–5 年高匹配佳作。"
+      "buildVersion": "95",
+      "versionDate": "2026-12-15T09:49:43Z",
+      "size": 36946908,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-95/MPLite-Hyrule-1.3.3-95.ipa",
+      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-95/MoviePilot.png",
+      "localizedDescription": "- 根治「推荐」等分栏最低评分误放行 TMDB 虚高片：服务端（NAS 1.1.3）与客户端统一仅按真实 IMDb / 豆瓣评分筛选，并为归档库新增 SQLite 持久化评分缓存，推荐卡片同步展示右上角评分角标。\n- 新增跨设备各分栏筛选条件自动同步（经 NAS）：iPhone 与 Android 设备及内外网切换自动保持筛选条件一致，支持编辑与清除双向对齐。\n- 修正评分滑块浮点精度（发送干净的 6.9 而非长小数）。"
     },
     {
       "name": "聚合热榜",
