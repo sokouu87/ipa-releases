@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "90",
-      "versionDate": "2026-12-09T10:55:25Z",
-      "size": 36883357,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-90/MPLite-Hyrule-1.3.3-90.ipa",
-      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-90/MoviePilot.png",
-      "localizedDescription": "全面架构瘦身与性能/正确性升级：\n- 性能提速：推荐缓存迁出 SharedPreferences 至原子文件与轻量启动提示、Hive 并行开盒、资源搜索预索引位掩码缓存、推荐墙订阅单请求全量索引消灭 N+1、播放器 LAN/WAN 250ms 竞速与可见性感知轮询。\n- 缺陷修复：修复弹幕服务器配置清空覆盖、PluginPaletteCache 外发 Cookie 与并发闸门、跨服站点缓存隔离（含 iOS 小组件清理）、401/PUT 切号竞态与 V3 失败信封解包。\n- 瘦身减负：卸载未初始化的 Drift 与冗余原生 sqlite3 库（APK 瘦身 6 MB）、移除 6 个未用上游插件与播放器独立残骸，保留海拉鲁字幕、第 89 版资源搜索与蓝光 ISO 原盘直连。"
+      "buildVersion": "91",
+      "versionDate": "2026-12-15T07:07:36Z",
+      "size": 36927347,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-91/MPLite-Hyrule-1.3.3-91.ipa",
+      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-91/MoviePilot.png",
+      "localizedDescription": "无限历史归档、个性化推荐引擎、底栏 6 栏重构与长按偏好闭环（需配合 NAS MPLiteDiscovery 1.1.1+）：\n- 无限翻页与后台持续归档：服务端改用 SQLite WAL 归档库与确定性 Keyset 游标，后台自动低速回填历史影视，彻底消除「下次预取 503」死锁与单年截断。\n- 个性化「推荐」栏与底栏 6 栏：底栏升级为「期待｜电影｜新片｜推荐｜电视剧｜流媒体」，默认落位「推荐」，结合 Emby 收藏/观看/剧集聚合与 MP 订阅/下载历史生成多路召回与中文推荐理由，390pt/375pt 窄屏及大字号自适配不溢出。\n- 长按偏好闭环与多端同步：长按卡片新增「喜欢 / 取消喜欢」「不喜欢」（降权且全站秒隐）与独立「删除」（0 权重纯隐藏），配 5 秒撤销条、本地旧隐藏列表无损迁云、多端自动同步与筛选抽屉恢复管理。"
     },
     {
       "name": "聚合热榜",
