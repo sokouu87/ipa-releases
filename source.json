@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "92",
-      "versionDate": "2026-12-15T07:35:21Z",
-      "size": 36927302,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-92/MPLite-Hyrule-1.3.3-92.ipa",
-      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-92/MoviePilot.png",
-      "localizedDescription": "分类栏交互与视觉细节打磨（基于第 91 版，配合 NAS MPLiteDiscovery 1.1.1+）：\n- 分类条宽度对齐底部主导航栏，6 个标签舒展排布不拥挤。\n- 标签精简为「期待｜电影｜New｜推荐｜剧集｜流媒」，其中「New」采用蓝色主题色突出显示。\n- 筛选按钮保持黑色前景色（与左侧探索图标一致），不再随筛选条件激活变色。"
+      "buildVersion": "93",
+      "versionDate": "2026-12-15T07:58:52Z",
+      "size": 36934191,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-93/MPLite-Hyrule-1.3.3-93.ipa",
+      "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-93/MoviePilot.png",
+      "localizedDescription": "分类条交互升级（基于第 92 版，配合 NAS MPLiteDiscovery 1.1.1+）：\n- 仿 iOS 系统底栏跟手滑动：按住分类条在「探索｜期待｜电影｜New｜推荐｜剧集｜流媒」之间左右滑动，半透明胶囊实时跟手移动并带跨格触觉反馈，中途不误加载相邻页面，松手即时激活目标栏并平滑归位，取消手势自动回弹。\n- 保留第 92 版全部视觉对齐（与底栏同宽、`New` 蓝色主题色、筛选图标恒定黑色）及第 91 版无限归档、个性化推荐与长按偏好闭环。"
     },
     {
       "name": "聚合热榜",
