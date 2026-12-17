@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "96",
-      "versionDate": "2026-12-15T10:35:03Z",
-      "size": 36951484,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-96/MPLite-Hyrule-1.3.3-96.ipa",
+      "buildVersion": "108",
+      "versionDate": "2026-12-17T10:36:26Z",
+      "size": 36988466,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-108/MPLite-Hyrule-1.3.3-108.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-96/MoviePilot.png",
-      "localizedDescription": "- 补全剧集豆瓣评分与豆瓣短评/长评：NAS（1.1.5）剧集优先经 IMDb 强编号反查豆瓣评分并提供 /douban_id 接口，详情页优先按强编号并兼容剧集「第一季」后缀匹配豆瓣条目，修复《律界战争》《黄蜂》《嗜血法医：杀魔复生》等剧集无豆瓣评分与评论问题。\n- 客户端加固归档分栏在 410 续页过期且快照 partial 时的恢复逻辑，确保重试/刷新立即安装新游标。"
+      "localizedDescription": "- 修复推荐页偶发刷新慢、转圈刷不出但杀掉重开即恢复的问题：配置 IOHttpClientAdapter 超时与空闲回收，切回前台自动清理挂死 Keep-Alive 连接并自愈失败冷却；支持下拉刷新取消挂起旧请求；首试超时/死连接自动重置连接池重试一次。\n- 包含 Wave 2 首页与推荐页性能及起滑流畅度优化：iOS ProMotion 按下预唤醒显著降低起滑 Frame-2 Hitch 与首帧响应延迟，并延后长按菜单构造与 IPC、优化海报卡片布局与缓存同步渲染。"
     },
     {
       "name": "聚合热榜",
