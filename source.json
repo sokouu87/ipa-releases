@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "108",
-      "versionDate": "2026-12-17T10:36:26Z",
-      "size": 36988466,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-108/MPLite-Hyrule-1.3.3-108.ipa",
+      "buildVersion": "109",
+      "versionDate": "2026-12-17T11:22:59Z",
+      "size": 36991433,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-109/MPLite-Hyrule-1.3.3-109.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-96/MoviePilot.png",
-      "localizedDescription": "- 修复推荐页偶发刷新慢、转圈刷不出但杀掉重开即恢复的问题：配置 IOHttpClientAdapter 超时与空闲回收，切回前台自动清理挂死 Keep-Alive 连接并自愈失败冷却；支持下拉刷新取消挂起旧请求；首试超时/死连接自动重置连接池重试一次。\n- 包含 Wave 2 首页与推荐页性能及起滑流畅度优化：iOS ProMotion 按下预唤醒显著降低起滑 Frame-2 Hitch 与首帧响应延迟，并延后长按菜单构造与 IPC、优化海报卡片布局与缓存同步渲染。"
+      "localizedDescription": "- 加深选中 Tab（含推荐页分类条、iOS 液态玻璃底栏与 Android 悬浮底栏）视觉对比度：升级为高饱和实感主色胶囊 + 纯白加粗文字/实心图标（iOS 底栏未选中自动切描边并降对比，New 选中自动切白字），在彩色海报滚动背景下清晰可辨。\n- 延续 1.3.3 (108) 推荐页断网/切后台连接池自动重置、取消挂起请求与自动重试修复，以及 Wave 2 起滑流畅度优化。"
     },
     {
       "name": "聚合热榜",
