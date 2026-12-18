@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "117",
-      "versionDate": "2026-12-18T16:07:00Z",
-      "size": 37132573,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-117/MPLite-Hyrule-1.3.3-117.ipa",
+      "buildVersion": "118",
+      "versionDate": "2026-12-18T16:30:00Z",
+      "size": 37131954,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-118/MPLite-Hyrule-1.3.3-118.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-96/MoviePilot.png",
-      "localizedDescription": "- 推荐底栏上滑菜单精简为 3×4 共 12 格（移除豆年/微新/微神，从右下角末尾往左上角依次为：New、推荐、电影、剧集、流媒、期待、动漫、国产、豆影、豆剧、豆书、微读）。\n- 修复「微读」榜单与微信读书详情封面无法显示问题：微信读书腾讯 CDN（cdn.weread.qq.com / myqcloud.com / qlogo.cn）统一改为 HTTPS 客户端直连，不再走服务端 cache/image 白名单拦截。\n- 修复书籍详情页豆瓣无书评时微信书评首屏错停在第 0 页（误显示豆瓣空态、需来回点按才刷新）的问题，空态文案修正为「暂无微信书评」。\n- 书籍短评区与全部短评页精简为仅展示豆瓣短评（保留书评区豆瓣/微信读书双平台左右滑动切换）。"
+      "localizedDescription": "- 修复冷启动直接进入推荐页四大榜单（微读 / 豆书 / 豆剧 / 豆影）提示「加载失败：榜单服务未初始化」的问题：RecommendChartWall 改为按需调用 BooksService.ensure() 自动初始化服务。\n- 含 3×4 逆序上滑菜单（右下角末尾起依次为 New、推荐、电影、剧集、流媒、期待、动漫、国产、豆影、豆剧、豆书、微读）、微读封面腾讯 CDN HTTPS 直连、微信书评首屏页码同步与单源豆瓣短评。"
     },
     {
       "name": "聚合热榜",
