@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "116",
-      "versionDate": "2026-12-18T15:26:30Z",
-      "size": 37153427,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-116/MPLite-Hyrule-1.3.3-116.ipa",
+      "buildVersion": "117",
+      "versionDate": "2026-12-18T16:07:00Z",
+      "size": 37132573,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-117/MPLite-Hyrule-1.3.3-117.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-96/MoviePilot.png",
-      "localizedDescription": "- 书籍全套界面（书籍详情、全部短评/书评、原生书评阅读页、匹配源校对与榜单页）全面切换为清爽白天浅色主体。\n- 修复评分卡文字与进度条过近问题（拉宽为 12px 间距），移除「豆瓣读书 ↗ / 微信读书 ↗」冗余前导字，彻底消除出版信息、评分人数及读过/在读/想读的省略号截断。\n- 推荐页移除左上角频道胶囊（保留右上角探索与筛选），底栏推荐上滑菜单改为无顶部说明条的 3×5 纯净网格，并修复下滑回底栏收起时的末尾上跳闪动。\n- 搜索页移除四大榜单速览卡，统一迁入推荐上滑菜单（豆影 / 豆剧 / 豆书 / 微读）：点开即为浅色排位榜单列表、无搜索框与顶部切换栏，全部子榜单分两行完整平铺展示。"
+      "localizedDescription": "- 推荐底栏上滑菜单精简为 3×4 共 12 格（移除豆年/微新/微神，从右下角末尾往左上角依次为：New、推荐、电影、剧集、流媒、期待、动漫、国产、豆影、豆剧、豆书、微读）。\n- 修复「微读」榜单与微信读书详情封面无法显示问题：微信读书腾讯 CDN（cdn.weread.qq.com / myqcloud.com / qlogo.cn）统一改为 HTTPS 客户端直连，不再走服务端 cache/image 白名单拦截。\n- 修复书籍详情页豆瓣无书评时微信书评首屏错停在第 0 页（误显示豆瓣空态、需来回点按才刷新）的问题，空态文案修正为「暂无微信书评」。\n- 书籍短评区与全部短评页精简为仅展示豆瓣短评（保留书评区豆瓣/微信读书双平台左右滑动切换）。"
     },
     {
       "name": "聚合热榜",
