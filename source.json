@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "113",
-      "versionDate": "2026-12-18T11:02:30Z",
-      "size": 37157196,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-113/MPLite-Hyrule-1.3.3-113.ipa",
+      "buildVersion": "114",
+      "versionDate": "2026-12-18T13:33:10Z",
+      "size": 37150204,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-114/MPLite-Hyrule-1.3.3-114.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-96/MoviePilot.png",
-      "localizedDescription": "- 推荐页形态 A 与液态玻璃上滑选台 Dock：去掉底栏上方常驻水平分类条，多释放一排海报视口；从底栏「推荐」单指连续上滑弹出无分类两行平铺（期待 / 电影 / 推荐 / New / 剧集 / 流媒 + 动漫 / 国产 / 豆热 / 豆年 / 微新 / 微神）选台面板，松手即切、下滑回底栏取消关闭，顶部配备当前频道胶囊与探索/筛选入口。\n- 4 面原生书墙：豆热（豆瓣每月热门图书）、豆年（2026→2015 历年年度图书降序无限接续瀑布流 + 本年子榜抽屉）、微新（微信飙升+热搜+新书三榜合一按推荐值降序）、微神（Top200+神作+神作潜力三榜合一按推荐值降序）。\n- 搜索页四大 3 项榜单小部件速览架：自上而下依次平铺「豆瓣电影 · 豆瓣剧集 · 豆瓣读书（Top250 置于末尾）· 微信读书」横向胶囊切榜小部件，点作品直达详情、点全部榜单进入完整分页榜。\n- 配套后端 MPLiteDiscovery 1.2.1 双源榜单聚合接口。"
+      "localizedDescription": "- 搜索页极简统一重排：移除「近期搜索」与右侧「收起」按钮，去掉粉色渐变顶栏与灰色遮罩/底色，全宽搜索框上移至安全区顶部，历史与联想菜单同宽严丝合缝对齐，四大榜单卡片统一纯白/深色表面。\n- 搜索联想双色无星标评分：移除 ★ 星标，仅展示纯数字评分；豆瓣分使用豆瓣绿、微信读书推荐值使用微读蓝，支持同一图书并排展示双平台分数。\n- 底栏推荐上滑手势加固：iOS 原生液态玻璃底栏（NativeTabBar）与 Flutter 双向锁定上滑选台期间的推荐 Tab，左右横滑选台不再串触切走底栏；下滑取消后（无论单指不抬起再上滑或二次新触摸上滑）均可稳定重开菜单。\n- 打通微信读书评分与书评详情（配套 MPLiteDiscovery 1.2.2）：修复 V3 分组搜索解析与中文短书名/全集版本匹配，补齐免 Key 公开接口兜底，书籍详情完整展示豆瓣 + 微读双评分、双平台短评/长评及热门划线。"
     },
     {
       "name": "聚合热榜",
