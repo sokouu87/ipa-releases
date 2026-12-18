@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "115",
-      "versionDate": "2026-12-18T13:50:20Z",
-      "size": 37155544,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-115/MPLite-Hyrule-1.3.3-115.ipa",
+      "buildVersion": "116",
+      "versionDate": "2026-12-18T15:26:30Z",
+      "size": 37153427,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-116/MPLite-Hyrule-1.3.3-116.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-96/MoviePilot.png",
-      "localizedDescription": "- 修复 iOS 启动与上滑闪退（NativeTabBar.swift）：移除对 UITabBarController 托管 tabBar.selectedItem 的直接赋值，改为通过外层容器 view.isUserInteractionEnabled 与 controller.selectedIndex 锁定底栏，并为系统底部 Home 条预留安全退场边距。\n- 搜索框右侧放大镜改为点击直接搜索站点资源（键盘回车继续打开电影/剧集/书籍三栏搜索列表）。\n- 含搜索页极简统一重排、无星标双色评分（豆瓣绿/微读蓝）、底栏推荐单指上滑选台 Dock 及微信读书评分书评详情。"
+      "localizedDescription": "- 书籍全套界面（书籍详情、全部短评/书评、原生书评阅读页、匹配源校对与榜单页）全面切换为清爽白天浅色主体。\n- 修复评分卡文字与进度条过近问题（拉宽为 12px 间距），移除「豆瓣读书 ↗ / 微信读书 ↗」冗余前导字，彻底消除出版信息、评分人数及读过/在读/想读的省略号截断。\n- 推荐页移除左上角频道胶囊（保留右上角探索与筛选），底栏推荐上滑菜单改为无顶部说明条的 3×5 纯净网格，并修复下滑回底栏收起时的末尾上跳闪动。\n- 搜索页移除四大榜单速览卡，统一迁入推荐上滑菜单（豆影 / 豆剧 / 豆书 / 微读）：点开即为浅色排位榜单列表、无搜索框与顶部切换栏，全部子榜单分两行完整平铺展示。"
     },
     {
       "name": "聚合热榜",
