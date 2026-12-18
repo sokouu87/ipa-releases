@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "111",
-      "versionDate": "2026-12-18T07:53:55Z",
-      "size": 37120242,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-111/MPLite-Hyrule-1.3.3-111.ipa",
+      "buildVersion": "112",
+      "versionDate": "2026-12-18T09:37:41Z",
+      "size": 37117210,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-112/MPLite-Hyrule-1.3.3-112.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-96/MoviePilot.png",
-      "localizedDescription": "- 新增「书籍」双源模块（豆瓣读书 × 微信读书）：搜索页默认态常驻 3 本读书榜单速览架，输入态支持搜书建议与 7 个豆瓣读书榜单。\n- 书籍详情页统一深色毛玻璃与豆瓣读书名片排版：双平台并排评分卡（豆瓣五星分布 + 微信读书推荐值/神作标签/资深书友推荐率，未配 Key 自动单源收拢）、点击评分徽标进入去广告页面、点击 🏆 荣誉热榜直达对应榜单、保留热门划线横滑卡（无顶部弹幕）。\n- 短评与长书评各自独立左右滑动切换豆瓣与微信读书；长书评支持纯原生深色全文阅读（无极调字号 + 回应楼层 + 去广告原网页兜底）与匹配源手动校对。\n- 搭配 NAS 服务端 MPLiteDiscovery 1.2.0（已部署生效，插件配置填 wrk- Key 即可开启微信读书双源）。"
+      "localizedDescription": "- 搜索页 v2 交互重构：去掉搜索框内站点选择按钮与底部繁杂媒体推荐面板，主体常驻 3 本读书榜单速览架。\n- 历史与混合补全下拉菜单：首行平铺 7 个纯图标快捷入口（电影 / 电视剧 / 演员 / 书籍 / 订阅库 / 整理历史 / 站点资源，支持空输入与带词双态直达）；补全列表融合影视与书籍实时联想，最右侧显示星标评分（去掉 ↖ 图标）；支持方案 A（底栏把手上滑 / 列表触底上推 / 点下方空白 / 右侧收起按钮）退出。\n- 回车与放大镜统一进入「电影 · 剧集 · 书籍」三 Tab 搜索结果页，移除顶部三张斜放海报头图，支持影视与书籍并行检索、智能默认 Tab 落位及列表/网格双视图。\n- 含豆瓣读书 × 微信读书双源书籍模块（双平台评分、短评/书评左右滑切换、原生深色书评阅读、热门划线与 🏆 荣誉热榜直达）。"
     },
     {
       "name": "聚合热榜",
