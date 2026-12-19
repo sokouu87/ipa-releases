@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "120",
-      "versionDate": "2026-12-19T12:05:00Z",
-      "size": 37160298,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-120/MPLite-Hyrule-1.3.3-120.ipa",
+      "buildVersion": "121",
+      "versionDate": "2026-12-19T18:38:00Z",
+      "size": 37559540,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-121/MPLite-Hyrule-1.3.3-121.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-96/MoviePilot.png",
-      "localizedDescription": "- 融入 Prowlarr + 115 离线下载适配：点击 Prowlarr 搜索结果自动预选「115离线下载」（一键快下同步路由至站点绑定下载器），点击普通 PT 站自动回切「mp_qbit」且不污染默认偏好。\n- 下载面板对 p115/u115 自动隐藏「直连下载」按钮并在无空间统计时兜底展示「115 离线」；下载器配置列表与仪表盘点击 115 离线下载器直接跳转实时任务页（/downloader?name=...），不再提示类型不支持，同时兼容展示「115 离线 / 115」。\n- 保留 119 全部特性：搜索下拉菜单「媒体库」与直搜「站点资源」、默认勾选 mteam/hhclub/audience/chd/Prowlarr、结果页加站增量后台搜索与默认「排除原盘 / ISO」筛选开关。"
+      "localizedDescription": "- 搜索页全面升级官方 256px 高清站点图标（Prowlarr 官方火焰虎标、M-Team 与 OurBits 高清重绘/官方源），0ms 零模糊直出；服务端与客户端默认不勾选 Prowlarr，点击仍走后台增量搜。\n- 全局跨 Tab 液态底栏上滑菜单：任意页面均可在 iOS 27 原生底栏全槽位垂直上滑拉起对应纯网格浅色毛玻璃菜单（未选格松手悬停不切底层页，横滑无损保留液态水滴），并可在「应用设置 / 设定」中可视化增删、拖拽排序与 3/4 列切换。\n- 底栏第 2 格升级为「媒体库」（上滑菜单：日历 / 电影订阅 / 电视剧订阅 / MP整理）：支持本地媒体与 115 云盘切换、7 类筛选、3 种排序与名称排序右侧 A-Z 避让滑动条、Grid 3 列与列表双视图、长按多选、左滑 5 秒撤销删除与右滑 CD2 双向互传（预设目录+4秒改选/停顿选目录）；独立日历页顶栏收敛为单一 5 维筛选按钮。\n- 底栏第 3 格升级为「下载器」（上滑菜单：海拉鲁字幕 / 插件中心 / Dashboard / 系统消息 / 账户 / 系统设置 / 文件管理）：单层浅色顶栏直出 mp_qbit 满血管控（外网自动平滑降级 MP 代理）并一键切换 115 离线下载；全新浅色 CD2 三合一文件管理器统一管理 NAS(nv/sata)、115 与百度网盘并支持跨盘传输队列与 MP 三大整理弹窗复用。\n- 最左侧 AI 栏默认直入「PC T3 智控」联通本机 T3 MCP（不受 MP AI Agent 开关阻塞），支持模型/项目选择、活跃线程接管、手机内联拍板回复与 PC 休眠离线一键局域网 WOL 唤醒。"
     },
     {
       "name": "聚合热榜",
