@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "119",
-      "versionDate": "2026-12-19T06:58:00Z",
-      "size": 37161240,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-119/MPLite-Hyrule-1.3.3-119.ipa",
+      "buildVersion": "120",
+      "versionDate": "2026-12-19T12:05:00Z",
+      "size": 37160298,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-120/MPLite-Hyrule-1.3.3-120.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-96/MoviePilot.png",
-      "localizedDescription": "- 搜索下拉菜单第 6 个图标改为「媒体库」（原「整理历史」），支持同时搜索已启用的 Emby / Jellyfin / 飞牛媒体库。\n- 搜索下拉菜单第 7 个图标「站点资源」改为直接发起搜索，不再弹出选站框。\n- 资源搜索默认勾选 mteam、hhclub、audience、chd，hdsky 与 ourbits 默认不勾选；在结果页手动新增站点时改为后台增量搜索并合并重排，不再重查已出结果的站点。\n- 资源搜索筛选弹窗新增「排除原盘 / ISO」开关（默认开启，隐藏蓝光原盘/BDMV/ISO，不误杀 REMUX/压制/WEB-DL，可随时关闭显示）。"
+      "localizedDescription": "- 融入 Prowlarr + 115 离线下载适配：点击 Prowlarr 搜索结果自动预选「115离线下载」（一键快下同步路由至站点绑定下载器），点击普通 PT 站自动回切「mp_qbit」且不污染默认偏好。\n- 下载面板对 p115/u115 自动隐藏「直连下载」按钮并在无空间统计时兜底展示「115 离线」；下载器配置列表与仪表盘点击 115 离线下载器直接跳转实时任务页（/downloader?name=...），不再提示类型不支持，同时兼容展示「115 离线 / 115」。\n- 保留 119 全部特性：搜索下拉菜单「媒体库」与直搜「站点资源」、默认勾选 mteam/hhclub/audience/chd/Prowlarr、结果页加站增量后台搜索与默认「排除原盘 / ISO」筛选开关。"
     },
     {
       "name": "聚合热榜",
