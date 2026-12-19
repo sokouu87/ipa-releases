@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "122",
-      "versionDate": "2026-12-19T19:02:00Z",
-      "size": 37580779,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-122/MPLite-Hyrule-1.3.3-122.ipa",
+      "buildVersion": "123",
+      "versionDate": "2026-12-19T19:16:00Z",
+      "size": 37569266,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-123/MPLite-Hyrule-1.3.3-123.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-96/MoviePilot.png",
-      "localizedDescription": "- 全子界面常驻底栏：除登录页、全屏播放器、模态弹窗与软键盘外，所有二级子页面均持续保留底栏与上滑菜单，随时一步切回主 Tab 或跨栏呼出快捷菜单。\n- 上滑锁定底栏零滑移：上滑呼出菜单后立即中止 iOS 27 底栏原生液态水滴追踪，左右拖动选择菜单格时底栏无滑动动画，选中视觉稳稳固定在上滑菜单对应的底栏图标上。\n- 底栏横滑直连上滑：支持手指在底栏任意位置横向滑到任意图标后不抬手直接上滑，即时弹出该图标的上滑菜单。\n- 保留 121 全部 2.0 新特性：256px 高清官方站点图标、默认不勾 Prowlarr、可配置 5 栏上滑菜单、浅色双源媒体库（CD2 双向互传与 5 秒撤销删除）、日历 5 维筛选、下载器双擎、CD2 三合一文件管理器与 AI 栏 PC T3 智控。"
+      "localizedDescription": "- 上滑取消手不离屏续滑：上滑打开菜单后下拉回底栏取消时，不中断当前手指触控，手不离屏即可继续左右滑选底栏图标（实时高亮+轻震反馈），再向上滑可直接拉起目标图标上滑菜单，或直接抬手切换至所选底栏 Tab。\n- 保留 122 全部特性：全子界面常驻底栏、上滑后底栏锁定无滑动动画、底栏任意横滑至图标直接上滑弹出菜单、256px 高清站点图标、双源媒体库（CD2 双向互传/5秒撤销）、下载器双擎、CD2 三合一文件管理器与 AI PC T3 智控。"
     },
     {
       "name": "聚合热榜",
