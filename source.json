@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "125",
-      "versionDate": "2026-12-20T10:22:26Z",
-      "size": 37684166,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-125/MPLite-Hyrule-1.3.3-125.ipa",
+      "buildVersion": "126",
+      "versionDate": "2026-12-20T11:22:01Z",
+      "size": 37719164,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-126/MPLite-Hyrule-1.3.3-126.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-96/MoviePilot.png",
-      "localizedDescription": "- 灵动岛下方统一三 Tab 指示条（Carbon 设计）：下载 [整理 | 下载 | 文件] 与媒体库 [字幕 | 媒体库 | 日历] 全部 6 页统一顶栏胶囊，支持点击直达、120Hz 横滑跟手、iOS 系统底栏同款按住左右滑动松手激活（Scrub-to-select）及多选锁止微抖提示；同步对 6 个子页顶栏去重瘦身。\n- 彻底修复全局底栏遮挡：修复媒体库撤销/转移浮条、右侧 A-Z 索引条及日历底距在 iOS 26 液态玻璃底栏下漏算安全区问题；全应用 15 个悬浮搜索/操作栏（含 MP 整理、海拉鲁字幕、插件中心、站点管理等）统一改用 SafeBottomBarFabLocation.center；底部 Toast 与 SnackBar 自动避让常驻底栏。\n- 媒体库彻底去除卡片左右滑删除/115 手势，全屏横滑 100% 归三页切换；删除与 115/本地转移统一收进 230ms 无缩放极速长按紧凑面板（支持一键传 115 / 选目录 / 直接播放 / 批量多选 / 原位二段防误删 + 5 秒撤销条）。\n- 下载页彻底移除 CupertinoContextMenu 慢速长按缩放控件，qBittorrent / MP 代理 / 115 离线与 CD2 文件列表全部升级 230ms 零缩放极速长按一屏紧凑面板（高频四宫格 + 3×2 配置双列 + 互斥二段防误删）。"
+      "localizedDescription": "- 下载与媒体库六页统一右上角搜索：整理 / 下载 / 文件 / 字幕 / 媒体库 / 日历（含电影与剧集订阅）全部统一为右上角搜索小图标 + 顶部按需展开内联搜索条；彻底移除下载器常驻搜索框以及整理、字幕、嵌入订阅页的底部冗余搜索条；补齐 115 离线下载与日历排期的真实关键字搜索过滤。\n- 豆瓣风格带海报搜索即时结果（Carbon 设计）：搜索页输入时自动按键盘视口动态适配高度，首屏稳露 3 条紧凑 40×54pt 带海报结果（片名年份、类型色标、微星级/豆瓣绿/微读蓝评分与元数据摘要），继续下滑顺滑浏览其余条目与历史词条不误关菜单，点击海报条目直达影视或书籍详情。\n- 同步包含 Build 125 灵动岛下统一三 Tab 指示条（点击/120Hz 联动/横滑松手激活）、全应用 15 处底栏避让及 230ms 无缩放极速长按面板。"
     },
     {
       "name": "聚合热榜",
