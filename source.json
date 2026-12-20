@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "123",
-      "versionDate": "2026-12-19T19:16:00Z",
-      "size": 37569266,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-123/MPLite-Hyrule-1.3.3-123.ipa",
+      "buildVersion": "124",
+      "versionDate": "2026-12-20T09:25:40Z",
+      "size": 37634878,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-124/MPLite-Hyrule-1.3.3-124.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-96/MoviePilot.png",
-      "localizedDescription": "- 上滑取消手不离屏续滑：上滑打开菜单后下拉回底栏取消时，不中断当前手指触控，手不离屏即可继续左右滑选底栏图标（实时高亮+轻震反馈），再向上滑可直接拉起目标图标上滑菜单，或直接抬手切换至所选底栏 Tab。\n- 保留 122 全部特性：全子界面常驻底栏、上滑后底栏锁定无滑动动画、底栏任意横滑至图标直接上滑弹出菜单、256px 高清站点图标、双源媒体库（CD2 双向互传/5秒撤销）、下载器双擎、CD2 三合一文件管理器与 AI PC T3 智控。"
+      "localizedDescription": "- 底栏五格焕新与双三页横滑：底栏重构为「AI · 下载 · 媒体库 · 推荐 · 搜索」；「下载」升级为 [MP 整理 | 下载 | 文件管理] 左右横滑（默认下载不记忆，点击图标直呼上滑菜单，MP 整理移除统计大卡，下载放大 42pt 双擎切换胶囊并统一 500ms 瞬时长按，CD2 根目录隐藏返回键、子目录左上角融合路径条、搜索化为传输队列旁图标）；「媒体库」升级为 [海拉鲁字幕 | 媒体库 | 日历] 左右横滑（默认媒体库不记忆、24pt 边缘切页零冲突，日历页顶部 [电影订阅 | 日历 | 剧集订阅] 三栏默认日历，订阅卡移除推荐区与年份标、顶部显下集播放时间、右下角显首集播放日期）；「搜索」上滑菜单焕新为插件中心、Dashboard、站点管理、系统消息、账户、设置（自动无损迁移旧配置）。\n- 统一无顶栏 AI 与双向互联：PC T3 与 MP 助手双向工具互通并注入专属 T3_COLLAB 协作防环规范，去掉双 AI 切换、顶栏与智控台；修复底栏遮挡与首切自动弹键盘；支持右滑呼出对话历史侧边栏；对话框集成相机/相册/文件直传与 1:1 复刻 T3 客户端模型+思考强度选择器；默认进入固定主对话并支持 10 轮/24k 字符积极自动压缩，零污染 T3 列表。"
     },
     {
       "name": "聚合热榜",
