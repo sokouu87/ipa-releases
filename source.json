@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "124",
-      "versionDate": "2026-12-20T09:25:40Z",
-      "size": 37634878,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-124/MPLite-Hyrule-1.3.3-124.ipa",
+      "buildVersion": "125",
+      "versionDate": "2026-12-20T10:22:26Z",
+      "size": 37684166,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-125/MPLite-Hyrule-1.3.3-125.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-96/MoviePilot.png",
-      "localizedDescription": "- 底栏五格焕新与双三页横滑：底栏重构为「AI · 下载 · 媒体库 · 推荐 · 搜索」；「下载」升级为 [MP 整理 | 下载 | 文件管理] 左右横滑（默认下载不记忆，点击图标直呼上滑菜单，MP 整理移除统计大卡，下载放大 42pt 双擎切换胶囊并统一 500ms 瞬时长按，CD2 根目录隐藏返回键、子目录左上角融合路径条、搜索化为传输队列旁图标）；「媒体库」升级为 [海拉鲁字幕 | 媒体库 | 日历] 左右横滑（默认媒体库不记忆、24pt 边缘切页零冲突，日历页顶部 [电影订阅 | 日历 | 剧集订阅] 三栏默认日历，订阅卡移除推荐区与年份标、顶部显下集播放时间、右下角显首集播放日期）；「搜索」上滑菜单焕新为插件中心、Dashboard、站点管理、系统消息、账户、设置（自动无损迁移旧配置）。\n- 统一无顶栏 AI 与双向互联：PC T3 与 MP 助手双向工具互通并注入专属 T3_COLLAB 协作防环规范，去掉双 AI 切换、顶栏与智控台；修复底栏遮挡与首切自动弹键盘；支持右滑呼出对话历史侧边栏；对话框集成相机/相册/文件直传与 1:1 复刻 T3 客户端模型+思考强度选择器；默认进入固定主对话并支持 10 轮/24k 字符积极自动压缩，零污染 T3 列表。"
+      "localizedDescription": "- 灵动岛下方统一三 Tab 指示条（Carbon 设计）：下载 [整理 | 下载 | 文件] 与媒体库 [字幕 | 媒体库 | 日历] 全部 6 页统一顶栏胶囊，支持点击直达、120Hz 横滑跟手、iOS 系统底栏同款按住左右滑动松手激活（Scrub-to-select）及多选锁止微抖提示；同步对 6 个子页顶栏去重瘦身。\n- 彻底修复全局底栏遮挡：修复媒体库撤销/转移浮条、右侧 A-Z 索引条及日历底距在 iOS 26 液态玻璃底栏下漏算安全区问题；全应用 15 个悬浮搜索/操作栏（含 MP 整理、海拉鲁字幕、插件中心、站点管理等）统一改用 SafeBottomBarFabLocation.center；底部 Toast 与 SnackBar 自动避让常驻底栏。\n- 媒体库彻底去除卡片左右滑删除/115 手势，全屏横滑 100% 归三页切换；删除与 115/本地转移统一收进 230ms 无缩放极速长按紧凑面板（支持一键传 115 / 选目录 / 直接播放 / 批量多选 / 原位二段防误删 + 5 秒撤销条）。\n- 下载页彻底移除 CupertinoContextMenu 慢速长按缩放控件，qBittorrent / MP 代理 / 115 离线与 CD2 文件列表全部升级 230ms 零缩放极速长按一屏紧凑面板（高频四宫格 + 3×2 配置双列 + 互斥二段防误删）。"
     },
     {
       "name": "聚合热榜",
