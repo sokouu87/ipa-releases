@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "128",
-      "versionDate": "2026-12-20T13:23:40Z",
-      "size": 37745222,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-128/MPLite-Hyrule-1.3.3-128.ipa",
+      "buildVersion": "129",
+      "versionDate": "2026-12-20T13:52:59Z",
+      "size": 37760401,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-129/MPLite-Hyrule-1.3.3-129.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-96/MoviePilot.png",
-      "localizedDescription": "- 搜索预览交互重塑（Carbon iOS 27 流体规范）：预览框内上下滑动列表不再降下键盘也不误关菜单；改为向下拖动搜索预览框底部大热区拉手（≥50pt 易抓热区 + 跨阈值轻震）降下键盘，向上拖动拉手弹簧跟手收起预览。\n- 随键盘同步到底的丝滑动画：根除分段硬上限、80pt 底栏高度阶跃与 1 帧渲染延迟导致的闪跳问题，预览窗口在键盘下落全程 1:1 跟手同步滑落并完整伸展至底栏上方 8pt，配合 iOS 27 临界阻尼弹簧实现开场、回弹、短列表到底与退场的丝滑过渡。\n- 同步包含 Build 127 推荐页顶栏 6-Tab 指示条（期待｜流媒｜剧集｜电影｜推荐｜New）及轻量贴底极速提示条。"
+      "localizedDescription": "- 搜索预览三行左右滑海报控件（Carbon 设计）：上方海报区固定每页展示 3 行紧凑海报，支持在海报上直接左右滑动或点按翻页条查看前后全部匹配海报（配 120Hz 形变胶囊指示点与页码计数，末页高度稳固不跳动，横向翻页与纵向滚动零冲突）。\n- 真实搜索补全与严格三段有序去重：接入豆瓣实时搜索词补全接口（MPLiteDiscovery `/search/suggest`）并结合本地词库，海报下方严格按「① 搜索补全（带关键字高亮与 ↖ 回填）→ ② 历史搜索 → ③ 搜索全部结果」排序，彻底过滤已在海报区展示的作品名，杜绝文字区重复列出海报条目。\n- 同步保留 Build 128 的 iOS 27 随键盘同步落底弹簧动画、52pt 大热区底部拉手（下拉降键盘 / 上拉收起）及预览列表内上下滑动不降键盘特性。"
     },
     {
       "name": "聚合热榜",
