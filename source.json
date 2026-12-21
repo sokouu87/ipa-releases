@@ -11,12 +11,12 @@
       "name": "MoviePilot 海拉鲁",
       "bundleIdentifier": "com.altman.moviepilot",
       "version": "1.3.3",
-      "buildVersion": "129",
-      "versionDate": "2026-12-20T13:52:59Z",
-      "size": 37760401,
-      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-129/MPLite-Hyrule-1.3.3-129.ipa",
+      "buildVersion": "130",
+      "versionDate": "2026-12-21T06:10:10Z",
+      "size": 37767772,
+      "downloadURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-130/MPLite-Hyrule-1.3.3-130.ipa",
       "iconURL": "https://github.com/sokouu87/ipa-releases/releases/download/mplite-hyrule-v1.3.3-96/MoviePilot.png",
-      "localizedDescription": "- 搜索预览三行左右滑海报控件（Carbon 设计）：上方海报区固定每页展示 3 行紧凑海报，支持在海报上直接左右滑动或点按翻页条查看前后全部匹配海报（配 120Hz 形变胶囊指示点与页码计数，末页高度稳固不跳动，横向翻页与纵向滚动零冲突）。\n- 真实搜索补全与严格三段有序去重：接入豆瓣实时搜索词补全接口（MPLiteDiscovery `/search/suggest`）并结合本地词库，海报下方严格按「① 搜索补全（带关键字高亮与 ↖ 回填）→ ② 历史搜索 → ③ 搜索全部结果」排序，彻底过滤已在海报区展示的作品名，杜绝文字区重复列出海报条目。\n- 同步保留 Build 128 的 iOS 27 随键盘同步落底弹簧动画、52pt 大热区底部拉手（下拉降键盘 / 上拉收起）及预览列表内上下滑动不降键盘特性。"
+      "localizedDescription": "- 推荐页默认落位 New：打开应用或进入推荐栏默认直接定位至「New」（picks），顶栏 6-Tab 指示条与底栏上滑菜单选中态同步对齐。\n- 搜索预览高键盘 2×2 双列海报重构（Carbon 设计 + Opus & Astra 交叉评审）：改为最多 2 行 × 每行 2 部作品（每页 4 部紧凑 34×46pt 海报），去除影视灰字中的导演与演员冗余信息（仅保留精炼地区与类型），压缩外框冗余留白，在实机高高度输入法键盘上方也能完整同屏露出两行海报、翻页指示条与下方搜索补全词条。\n- 海报左右翻页干脆提速：自定义高刚度临界阻尼翻页物理与 150ms 快切曲线，轻拨即切页、干脆利落不拖沓。"
     },
     {
       "name": "聚合热榜",
